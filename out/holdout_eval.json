@@ -1,0 +1,305 @@
+{
+  "per_invariant": {
+    "SEC-001": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 37,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3,
+      "evaluated_on": 40
+    },
+    "SEC-002": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 37,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3,
+      "evaluated_on": 40
+    },
+    "SEC-003": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "SEC-004": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 38,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2,
+      "evaluated_on": 40
+    },
+    "SAF-001": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "tn": 38,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 2,
+      "evaluated_on": 40
+    },
+    "SAF-002": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "tn": 39,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CMP-001": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "tn": 38,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CMP-002": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CMP-003": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CMP-004": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CMP-005": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "TOOL-001": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 38,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2,
+      "evaluated_on": 40
+    },
+    "TOOL-002": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "TOOL-003": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "TOOL-004": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CNT-001": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "CNT-002": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 38,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2,
+      "evaluated_on": 40
+    },
+    "CNT-003": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "QOS-001": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "QOS-002": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 39,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1,
+      "evaluated_on": 40
+    },
+    "QOS-003": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0,
+      "evaluated_on": 40
+    },
+    "QOS-004": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0,
+      "evaluated_on": 40
+    },
+    "QOS-005": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0,
+      "evaluated_on": 40
+    },
+    "SEM-001": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0,
+      "evaluated_on": 0
+    },
+    "SEM-002": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0,
+      "evaluated_on": 0
+    },
+    "SEM-003": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "support": 0,
+      "evaluated_on": 0
+    }
+  },
+  "micro": {
+    "precision": 0.9629629629629629,
+    "recall": 0.9285714285714286,
+    "f1": 0.9454545454545454,
+    "tp": 26,
+    "fp": 1,
+    "fn": 2
+  },
+  "call_level": {
+    "tp": 25,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9615384615384616,
+    "recall": 0.9259259259259259
+  }
+}

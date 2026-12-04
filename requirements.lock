@@ -1,0 +1,2 @@
+# Runtime dependencies - fully resolved, exact pins (PyYAML has no dependencies)
+PyYAML==6.0.3

@@ -1,0 +1,4 @@
+# Keep Linux line endings for files used inside Docker/CI, even when committed from Windows
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary

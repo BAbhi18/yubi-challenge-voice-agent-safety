@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vasafe"
+version = "1.0.0"
+description = "Voice Agent Safety & Invariant Verification: continuous auditing of autonomous voice agents at 100k+ calls/day"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyYAML==6.0.3"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "hypothesis==6.170.28"]
+llm = ["anthropic==2.17.0"]
+
+[project.scripts]
+vasafe = "vasafe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

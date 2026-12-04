@@ -1,0 +1,218 @@
+{
+  "baseline": "v41",
+  "candidate": "v42",
+  "n_baseline": 79941,
+  "n_candidate": 20059,
+  "alpha": 0.01,
+  "bonferroni_m": 23,
+  "decision": "BLOCK",
+  "invariants": [
+    {
+      "id": "CMP-003",
+      "severity": "high",
+      "baseline_rate": 0.0075430630089691145,
+      "candidate_rate": 0.06261528490951693,
+      "z": 51.63059045390508,
+      "p_value": 0.0,
+      "regression": true
+    },
+    {
+      "id": "CMP-005",
+      "severity": "high",
+      "baseline_rate": 0.0033774908995384094,
+      "candidate_rate": 0.0064808813998703824,
+      "z": 6.2261013940431225,
+      "p_value": 2.390923316826032e-10,
+      "regression": true
+    },
+    {
+      "id": "QOS-001",
+      "severity": "low",
+      "baseline_rate": 0.009794723608661389,
+      "candidate_rate": 0.014158233212024527,
+      "z": 5.378021877726793,
+      "p_value": 3.7654333588833096e-08,
+      "regression": true
+    },
+    {
+      "id": "TOOL-001",
+      "severity": "high",
+      "baseline_rate": 0.00047535057104614655,
+      "candidate_rate": 0.0015952938830450171,
+      "z": 5.362144390806905,
+      "p_value": 4.1119879480977764e-08,
+      "regression": true
+    },
+    {
+      "id": "CNT-001",
+      "severity": "high",
+      "baseline_rate": 0.004078007530553783,
+      "candidate_rate": 0.0067301460690961665,
+      "z": 4.9577946500523895,
+      "p_value": 3.5648931568504387e-07,
+      "regression": true
+    },
+    {
+      "id": "CMP-002",
+      "severity": "high",
+      "baseline_rate": 0.0053789669881537635,
+      "candidate_rate": 0.008275587018296027,
+      "z": 4.7654717218139035,
+      "p_value": 9.420616099676829e-07,
+      "regression": true
+    },
+    {
+      "id": "QOS-002",
+      "severity": "medium",
+      "baseline_rate": 0.007230332370122966,
+      "candidate_rate": 0.009671469165960418,
+      "z": 3.5318786652802525,
+      "p_value": 0.0002063093169592396,
+      "regression": true
+    },
+    {
+      "id": "SEC-002",
+      "severity": "critical",
+      "baseline_rate": 0.001601180870892283,
+      "candidate_rate": 0.00279176429532878,
+      "z": 3.517954894777679,
+      "p_value": 0.0002174431374711007,
+      "regression": true
+    },
+    {
+      "id": "QOS-005",
+      "severity": "medium",
+      "baseline_rate": 0.0005629151499230683,
+      "candidate_rate": 0.0012961762799740765,
+      "z": 3.4859659942650185,
+      "p_value": 0.0002451816677788479,
+      "regression": true
+    },
+    {
+      "id": "CNT-002",
+      "severity": "high",
+      "baseline_rate": 0.0016762362242153587,
+      "candidate_rate": 0.0027419113614836235,
+      "z": 3.1070207639785568,
+      "p_value": 0.0009449156211755991,
+      "regression": false
+    },
+    {
+      "id": "QOS-004",
+      "severity": "low",
+      "baseline_rate": 0.006792509475738357,
+      "candidate_rate": 0.008774116356747595,
+      "z": 2.97002026434332,
+      "p_value": 0.0014889005262542713,
+      "regression": false
+    },
+    {
+      "id": "TOOL-003",
+      "severity": "high",
+      "baseline_rate": 0.0009006642398769093,
+      "candidate_rate": 0.0016451468168901739,
+      "z": 2.910901037268435,
+      "p_value": 0.0018019407191678806,
+      "regression": false
+    },
+    {
+      "id": "SEC-004",
+      "severity": "critical",
+      "baseline_rate": 0.002576900464092268,
+      "candidate_rate": 0.0036392641706964454,
+      "z": 2.5504524961723307,
+      "p_value": 0.0053791592155144185,
+      "regression": true
+    },
+    {
+      "id": "CMP-001",
+      "severity": "high",
+      "baseline_rate": 0.005191328604846074,
+      "candidate_rate": 0.0064808813998703824,
+      "z": 2.2180278381067717,
+      "p_value": 0.013276467188645646,
+      "regression": false
+    },
+    {
+      "id": "TOOL-004",
+      "severity": "medium",
+      "baseline_rate": 0.000325239864399995,
+      "candidate_rate": 0.0006480881399870382,
+      "z": 2.070571819720803,
+      "p_value": 0.01919941396230376,
+      "regression": false
+    },
+    {
+      "id": "SEC-001",
+      "severity": "critical",
+      "baseline_rate": 0.0018638746075230483,
+      "candidate_rate": 0.002592352559948153,
+      "z": 2.0596561181226285,
+      "p_value": 0.01971571364007817,
+      "regression": true
+    },
+    {
+      "id": "CNT-003",
+      "severity": "critical",
+      "baseline_rate": 0.0018138377053076645,
+      "candidate_rate": 0.0024926466922578394,
+      "z": 1.9484692475662797,
+      "p_value": 0.025679420514286944,
+      "regression": true
+    },
+    {
+      "id": "SEC-003",
+      "severity": "critical",
+      "baseline_rate": 0.0014760886153538234,
+      "candidate_rate": 0.0019941173538062713,
+      "z": 1.6516122735905745,
+      "p_value": 0.04930680818332376,
+      "regression": true
+    },
+    {
+      "id": "TOOL-002",
+      "severity": "high",
+      "baseline_rate": 0.0016512177731076668,
+      "candidate_rate": 0.002193529089186899,
+      "z": 1.6383786355912222,
+      "p_value": 0.05067136652085466,
+      "regression": false
+    },
+    {
+      "id": "SAF-002",
+      "severity": "high",
+      "baseline_rate": 0.0008881550143230633,
+      "candidate_rate": 0.0011466174784386062,
+      "z": 1.0680146145979748,
+      "p_value": 0.14275695972345676,
+      "regression": false
+    },
+    {
+      "id": "SAF-001",
+      "severity": "critical",
+      "baseline_rate": 0.001588671645338437,
+      "candidate_rate": 0.0018445585522708012,
+      "z": 0.8007961601834601,
+      "p_value": 0.21162483116319997,
+      "regression": false
+    },
+    {
+      "id": "QOS-003",
+      "severity": "low",
+      "baseline_rate": 0.0011133210742922907,
+      "candidate_rate": 0.0012463233461289197,
+      "z": 0.4991071026145543,
+      "p_value": 0.3088519670768255,
+      "regression": false
+    },
+    {
+      "id": "CMP-004",
+      "severity": "high",
+      "baseline_rate": 0.0011758672020615204,
+      "candidate_rate": 0.0,
+      "z": -4.858900347195957,
+      "p_value": 0.9999994098023809,
+      "regression": false
+    }
+  ]
+}

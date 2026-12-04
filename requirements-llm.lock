@@ -1,0 +1,2 @@
+# Optional: real LLM judge (judge.provider: anthropic). Not needed for the demo or tests.
+anthropic==2.17.0
